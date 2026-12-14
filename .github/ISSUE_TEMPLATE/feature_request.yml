@@ -1,0 +1,22 @@
+name: Feature request · اقتراح ميزة
+description: Suggest an improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do? · وش تبي تسوي؟
+      description: Describe the situation and the problem first, then your idea.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested solution · الحل المقترح
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy · الخصوصية
+      options:
+        - label: The feature can work without uploading files or adding network requests.
+          required: true

@@ -2,6 +2,8 @@
 
 **[استخدم الأداة · Open Jammi](https://albraahamada.github.io/jammi/)**
 
+![Jammi turning four scanned pages into one PDF in the browser](docs/demo.gif)
+
 حوّل صور المستندات والملاحظات إلى PDF واحد، ورتّب الصفحات ودوّرها. أداة عربية مجانية تعمل داخل المتصفح دون رفع الصور أو تسجيل حساب.
 
 Jammi turns JPEG, PNG, and WebP images into a single PDF, entirely in your browser. It is a sister project to [Saghir](https://albraahamada.github.io/saghir/).

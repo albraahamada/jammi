@@ -1,0 +1,34 @@
+name: Bug report · بلاغ عن مشكلة
+description: Something does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic or public sample images only. Never attach private documents.
+        استخدم صورًا تجريبية فقط، ولا ترفق مستندات خاصة.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · خطوات تكرار المشكلة
+      placeholder: "1. Open the page\n2. Select 4 JPEG files and rotate the second\n3. Press Create PDF"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result · المتوقع وما حدث فعلًا
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version · المتصفح وإصداره
+      placeholder: Chrome 131 on Android 15
+    validations:
+      required: true
+  - type: input
+    id: files
+    attributes:
+      label: File types and sizes · نوع الملفات وحجمها
+      placeholder: 4 JPEG scans, about 700 KB each
